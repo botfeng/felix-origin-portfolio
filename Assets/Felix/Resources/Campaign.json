@@ -1,0 +1,240 @@
+{
+  "regions": [
+    {
+      "id": "academy",
+      "category": 0,
+      "scene": "Town",
+      "content": "WorldAcademy",
+      "mapMinX": -57,
+      "mapMaxX": 96,
+      "mapMinZ": -172,
+      "mapMaxZ": -59,
+      "arrivals": [
+        {
+          "id": "wilds_gate",
+          "x": 50,
+          "z": -149
+        },
+        {
+          "id": "from_wilds",
+          "x": 48,
+          "z": -145
+        },
+        {
+          "id": "from_forest",
+          "x": 76,
+          "z": -140
+        },
+        {
+          "id": "market_fountain",
+          "x": 10,
+          "z": -116
+        },
+        {
+          "id": "spring_gate",
+          "x": 81.5,
+          "y": -127.929,
+          "z": -136.3,
+          "exactY": true
+        },
+        {
+          "id": "spring_arrival",
+          "x": 80.598,
+          "y": -127.883,
+          "z": -138.524,
+          "exactY": true
+        }
+      ],
+      "saves": [
+        "camp",
+        "market_fountain"
+      ],
+      "links": [
+        {
+          "id": "spring_gate",
+          "destination": "spring",
+          "spawn": "first_home",
+          "requires": "dispatch"
+        }
+      ],
+      "sceneFolder": "Assets/Art17/Scenes/",
+      "map": "Art094Local/Maps/world_academy_town_map",
+      "mapUv": {"x": 0.0517578125, "y": 0.1689453125, "z": 0.896484375, "w": 0.662109375},
+      "fallLimit": -145,
+      "arrivalYaw": -78
+    },
+    {
+      "id": "spring",
+      "category": 1,
+      "scene": "Adventure027",
+      "sceneFolder": "Assets/Felix027/Runtime/",
+      "content": "M11Spring",
+      "map": "Art094Local/Maps/M11/World_North",
+      "mapMinX": -599.8,
+      "mapMaxX": 600.2,
+      "mapMinZ": -499.9,
+      "mapMaxZ": 1900.1,
+      "fallLimit": -102,
+      "safeRadius": 32,
+      "spawnRadius": 38,
+      "retireRadius": 73,
+      "arrivalYaw": 145,
+      "arrivals": [
+        { "id":"first_home","x":67.95,"y":40.82,"z":-196.24,"exactY":true },
+        { "id":"gate","x":63.30,"y":39.999,"z":-195.53,"exactY":true },
+        { "id":"spring_return","x":60.927,"y":39.999,"z":-195.168,"exactY":true },
+        { "id":"cave","x":-153.94,"y":6.46,"z":-228.33,"exactY":true },
+        { "id":"cave_out","x":-124.15,"y":3.36,"z":-226.9,"exactY":true },
+        { "id":"temple","x":171.09,"y":34.00,"z":133.63,"exactY":true },
+        { "id":"watch","x":95.00,"y":33.46,"z":190.60,"exactY":true },
+        { "id":"review_road","x":40.20,"y":40.00,"z":-163.90,"exactY":true },
+        { "id":"review_ruin","x":157.20,"y":34.89,"z":151.10,"exactY":true },
+        { "id":"review_beacon_camp","x":23.00,"y":20.78,"z":127.00,"exactY":true },
+        { "id":"review_boss","x":344.74,"y":28.63,"z":282.18,"exactY":true },
+        { "id":"review_pass","x":406.4,"y":23.5,"z":623.0,"exactY":true },
+        { "id":"review_home_room","x":69.73,"y":40.93,"z":-200.02,"exactY":true }
+      ],
+      "saves": ["camp","temple","watch"],
+      "links": [{ "id":"spring_return","destination":"academy","spawn":"spring_arrival","requires":"dispatch" }]
+    },
+    {
+      "id": "forest",
+      "referenceLevel": 3,
+      "scene": "WorldForest",
+      "content": "ForestMarch",
+      "map": "UI/Maps/forest_march_map",
+      "category": 2,
+      "mapMinX": -28,
+      "mapMaxX": 28,
+      "mapMinZ": -6,
+      "mapMaxZ": 134,
+      "mapUv": {
+        "x": 0.3046875,
+        "y": 0.01171875,
+        "z": 0.390625,
+        "w": 0.9765625
+      },
+      "arrivals": [
+        {
+          "id": "academy_road",
+          "x": -2.8,
+          "z": 3.8
+        },
+        {
+          "id": "relay_road",
+          "x": 4,
+          "z": 119
+        },
+        {
+          "id": "from_relay",
+          "x": 3,
+          "z": 116
+        },
+        {
+          "id": "watch",
+          "x": -6,
+          "z": 41
+        }
+      ],
+      "saves": [
+        "camp",
+        "watch"
+      ],
+      "links": [
+        {
+          "id": "academy_road",
+          "destination": "academy",
+          "spawn": "from_forest"
+        },
+        {
+          "id": "relay_road",
+          "destination": "relay",
+          "spawn": "camp",
+          "requires": "beacon"
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "category": 2,
+      "scene": "WorldRelay",
+      "content": "WorldRelay",
+      "map": "UI/Maps/world_relay_map",
+      "mapMinX": -24,
+      "mapMaxX": 24,
+      "mapMinZ": -9,
+      "mapMaxZ": 66,
+      "arrivals": [
+        {
+          "id": "relay_ford",
+          "x": -20,
+          "z": 27
+        }
+      ],
+      "saves": [
+        "camp",
+        "relay_ford"
+      ],
+      "links": [
+        {
+          "id": "forest_road",
+          "destination": "forest",
+          "spawn": "from_relay"
+        }
+      ],
+      "mapUv": {
+        "x": 0.1953125,
+        "y": 0.02392578125,
+        "z": 0.609375,
+        "w": 0.9521484375
+      }
+    },
+    {
+      "id": "wilds",
+      "category": 1,
+      "unlocksWith": "dispatch",
+      "scene": "Forest",
+      "content": "WorldWilds",
+      "mapMinX": 0,
+      "mapMaxX": 1000,
+      "mapMinZ": 0,
+      "mapMaxZ": 1000,
+      "spawnRadius": 29,
+      "retireRadius": 41,
+      "arrivals": [
+        {
+          "id": "wilds_return",
+          "x": 507,
+          "z": 195
+        },
+        {
+          "id": "stockade_approach",
+          "x": 502,
+          "z": 266
+        },
+        {
+          "id": "trailcamp_approach",
+          "x": 572,
+          "z": 285
+        }
+      ],
+      "saves": [
+        "camp",
+        "wilds_outpost"
+      ],
+      "links": [
+        {
+          "id": "wilds_return",
+          "destination": "academy",
+          "spawn": "from_wilds",
+          "requires": "dispatch"
+        }
+      ],
+      "sceneFolder": "Assets/Art17/Scenes/Tribes/",
+      "map": "Art094Local/Maps/world_wilds_forest_map",
+      "fallLimit": -9,
+      "arrivalYaw": 63.62,
+      "safeRadius": 14
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "chains": [
+    { "profession": "class.swordsman", "steps": [
+      {"action": "Sword_N1", "duration": 0.7166667, "buffer": 0.2333333, "recoveryGrace": 0.16, "dodgeFrom": 0.06, "skillFrom": 0.1, "rangeScale": 1, "travel": 0.3, "hits": [{"time": 0.2166667, "active": 0.0666667, "power": 1}], "link": 0.3833333, "moveFrom": 0.3166667},
+      {"action": "Sword_N2", "duration": 0.7166667, "buffer": 0.2333333, "recoveryGrace": 0.16, "dodgeFrom": 0.07, "skillFrom": 0.12, "rangeScale": 1, "travel": 0.35, "hits": [{"time": 0.2, "active": 0.0666667, "power": 1.1}], "link": 0.3666667, "moveFrom": 0.3},
+      {"action": "Sword_N3", "duration": 0.8666667, "buffer": 0.25, "recoveryGrace": 0.16, "dodgeFrom": 0.08, "skillFrom": 0.14, "rangeScale": 1, "travel": 0.38, "hits": [{"time": 0.2833333, "active": 0.0666667, "power": 1.2}], "link": 0.45, "moveFrom": 0.3666667},
+      {"action": "Sword_N4", "duration": 1.1, "buffer": 0.25, "recoveryGrace": 0.16, "dodgeFrom": 0.14, "skillFrom": 0.22, "rangeScale": 1, "travel": 0.45, "hits": [{"time": 0.4, "active": 0.0666667, "power": 1.6}], "link": 1.1, "moveFrom": 0.55}
+    ]},
+    { "profession": "class.mage", "steps": [
+      {"action": "Mage_N1", "duration": 0.8166667, "buffer": 0.2333333, "recoveryGrace": 0.16, "dodgeFrom": 0.04, "skillFrom": 0.06, "rangeScale": 1, "travel": 0.2, "hits": [{"time": 0.2666667, "active": 0, "power": 1}], "link": 0.4166667, "moveFrom": 0.3666667},
+      {"action": "Mage_N2", "duration": 0.8, "buffer": 0.2333333, "recoveryGrace": 0.16, "dodgeFrom": 0.05, "skillFrom": 0.08, "rangeScale": 1, "travel": 0.2, "hits": [{"time": 0.2333333, "active": 0, "power": 1.1}], "link": 0.3833333, "moveFrom": 0.3166667},
+      {"action": "Mage_N3", "duration": 0.9666667, "buffer": 0.25, "recoveryGrace": 0.16, "dodgeFrom": 0.06, "skillFrom": 0.1, "rangeScale": 1, "travel": 0.24, "hits": [{"time": 0.3833333, "active": 0, "power": 1.25}], "link": 0.5333333, "moveFrom": 0.4333333},
+      {"action": "Mage_N4", "duration": 1.2333333, "buffer": 0.25, "recoveryGrace": 0.16, "dodgeFrom": 0.1, "skillFrom": 0.16, "rangeScale": 1, "travel": 0.25, "hits": [{"time": 0.45, "active": 0, "power": 1.55}], "link": 1.2333333, "moveFrom": 0.5833333}
+    ]},
+    { "profession": "class.archer", "steps": [
+      {"action": "Bow_N1", "duration": 0.8, "buffer": 0.2333333, "recoveryGrace": 0.16, "dodgeFrom": 0.04, "skillFrom": 0.06, "rangeScale": 1, "travel": 0.17, "hits": [{"time": 0.2666667, "active": 0, "power": 1}], "link": 0.4166667, "moveFrom": 0.3666667},
+      {"action": "Bow_N2", "duration": 0.7, "buffer": 0.2, "recoveryGrace": 0.16, "dodgeFrom": 0.05, "skillFrom": 0.07, "rangeScale": 1, "travel": 0.18, "hits": [{"time": 0.2166667, "active": 0, "power": 1}], "link": 0.35, "moveFrom": 0.3},
+      {"action": "Bow_N3", "duration": 0.8833333, "buffer": 0.25, "recoveryGrace": 0.16, "dodgeFrom": 0.06, "skillFrom": 0.09, "rangeScale": 1, "travel": 0.19, "hits": [{"time": 0.3333333, "active": 0, "power": 1.15}], "link": 0.4833333, "moveFrom": 0.4166667},
+      {"action": "Bow_N4", "duration": 1.0166667, "buffer": 0.25, "recoveryGrace": 0.16, "dodgeFrom": 0.06, "skillFrom": 0.1, "rangeScale": 1, "travel": 0.2, "hits": [{"time": 0.2333333, "active": 0, "power": 0.6}, {"time": 0.45, "active": 0, "power": 0.6}], "link": 0.6166667, "moveFrom": 0.5333333},
+      {"action": "Bow_N5", "duration": 1.0833333, "buffer": 0.25, "recoveryGrace": 0.16, "dodgeFrom": 0.1, "skillFrom": 0.15, "rangeScale": 1, "travel": 0.22, "hits": [{"time": 0.4333333, "active": 0, "power": 1.5}], "link": 1.0833333, "moveFrom": 0.5666667}
+    ]}
+  ]
+}

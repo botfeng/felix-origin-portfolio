@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+**/TestResults/
+/artifacts/
+/.vs/
+/.idea/
+.env
+.env.*
+!.env.example
+*.user
+*.log
+*.unitypackage
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Builds/

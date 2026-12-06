@@ -1,0 +1,618 @@
+{
+  "steps": [
+    {
+      "id": "ch01-q01.accept",
+      "quest": "CH01-Q01",
+      "kind": "talk",
+      "hook": "CH01-Q01/Merchant",
+      "title": "商路委托",
+      "objective": "与村口商人交谈，主动接下委托",
+      "titleEn": "Caravan commission",
+      "objectiveEn": "Speak to the trader by the village road",
+      "speakerZh": "村口商人",
+      "speakerEn": "Village trader",
+      "zh": [
+        "今天原本应该有一批货送到，但商队到现在还没有消息。",
+        "最近森林里的怪物越来越靠近道路。你如果准备出村，能帮我看看吗？",
+        "找找盖着蓝布的货箱。那是我们的标记。要是有人受伤，先救人。"
+      ],
+      "en": [
+        "A shipment was due today, but there has been no word from the caravan.",
+        "Creatures from the forest have been straying closer to the road. If you're heading out, would you look for the caravan?",
+        "Look for a crate covered in blue cloth. That's our mark. If anyone's hurt, see to them first."
+      ]
+    },
+    {
+      "id": "ch01-q01.manifest",
+      "quest": "CH01-Q01",
+      "kind": "inspect",
+      "hook": "CH01-Q01/Entry -> Focus/Road_12",
+      "title": "货单碎页",
+      "objective": "沿商路核对蓝布货箱和送货批次",
+      "titleEn": "Torn manifest",
+      "objectiveEn": "Check the blue-covered crate on the trade road",
+      "zh": ["蓝布下面压着一角货单。编号与村口商人交代的一样，这支商队确实走了这条路。"],
+      "en": ["A corner of the manifest is caught under the blue cloth. The batch number matches the trader's description. This is the caravan's route."]
+    },
+    {
+      "id": "ch01-q01.tracks",
+      "quest": "CH01-Q01",
+      "kind": "inspect",
+      "hook": "CH01-Q01/Entry -> Focus/Road_23",
+      "title": "泥地足迹",
+      "objective": "辨认离开主路的脚印",
+      "titleEn": "Tracks in the mud",
+      "objectiveEn": "Read the tracks leading off the road",
+      "zh": ["车辙在这里突然偏向林缘。人的脚印深浅不一，几行短靴印从两边汇了进来。袭击者可能还在前面。"],
+      "en": ["The wagon tracks veer toward the trees. Uneven human footprints lead away, with smaller boot prints closing in from either side. The attackers may still be up ahead."]
+    },
+    {
+      "id": "ch01-q01.first_ambush",
+      "quest": "CH01-Q01",
+      "kind": "fight",
+      "hook": "CH01-Q01/Entry -> Focus/Road_26",
+      "title": "林缘伏击",
+      "objective": "应对从林缘冲出的哥布林",
+      "titleEn": "Tree-line ambush",
+      "objectiveEn": "Fight off the goblins emerging from the trees",
+      "group": "spring.road.ambush",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q01.axle",
+      "quest": "CH01-Q01",
+      "kind": "inspect",
+      "hook": "CH01-Q01/Supplies",
+      "title": "断轴与遗留货箱",
+      "objective": "检查停在坡边的货车残件",
+      "titleEn": "Broken axle and abandoned cargo",
+      "objectiveEn": "Examine the wreck by the slope",
+      "zh": ["车轴被斧刃劈断。完好的箱子还在，破损的箱子被拖向了下坡。车后留出一条人能通过的窄道。"],
+      "en": ["An axe split the axle. The intact crates are still here, while damaged ones were dragged downhill. There's enough room to slip past the back of the wagon."]
+    },
+    {
+      "id": "ch01-q01.cart",
+      "quest": "CH01-Q01",
+      "kind": "fight",
+      "hook": "CH01-Q01/Focus",
+      "title": "废弃货车",
+      "objective": "利用货车掩护，解除近战与远射威胁",
+      "titleEn": "Abandoned wagon",
+      "objectiveEn": "Use the wreck for cover and deal with the melee fighters and archers",
+      "group": "spring.road.cart",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q01.signal",
+      "quest": "CH01-Q01",
+      "kind": "inspect",
+      "hook": "CH01-Q01/Story",
+      "title": "临时求救标记",
+      "objective": "沿车后窄道寻找幸存者的标记",
+      "titleEn": "A marker for help",
+      "objectiveEn": "Find the survivor's marker beyond the wagon",
+      "zh": ["一块蓝布被折成三角夹在路边。旁边用炭写着两个字：有人。布尖指着背风的低处。"],
+      "en": ["A triangle of blue cloth is wedged beside the trail. The charcoal scrawl beside it reads, 'Someone here.' The cloth points toward a sheltered hollow."]
+    },
+    {
+      "id": "ch01-q01.survivor",
+      "quest": "CH01-Q01",
+      "kind": "talk",
+      "hook": "CH01-Q01/Survivor",
+      "title": "失联的商队成员",
+      "objective": "到低处找到并询问幸存者",
+      "titleEn": "Missing caravan member",
+      "objectiveEn": "Find the caravan survivor in the hollow",
+      "speakerZh": "商队成员",
+      "speakerEn": "Caravan survivor",
+      "zh": [
+        "我们遇到了袭击，只能暂时躲进附近的洞穴。",
+        "后来里面传来奇怪的声音，连追来的怪物都变得不安。还有些货物留在那里。",
+        "我还能走。你把岔路上的追兵拦住，我就能沿旧运货道找村里的接应人。"
+      ],
+      "en": [
+        "We were attacked and took shelter in a nearby cave.",
+        "Then a strange sound came from deeper inside. Even the creatures pursuing us grew uneasy. Some of the cargo is still in there.",
+        "I can walk. If you clear the pursuers at the fork, I can take the old freight road and meet the village scout."
+      ]
+    },
+    {
+      "id": "ch01-q01.retreat",
+      "quest": "CH01-Q01",
+      "kind": "fight",
+      "hook": "CH01-Q01/Focus -> Exit/Road_11",
+      "title": "撤离岔口",
+      "objective": "解除撤离路线上的剩余威胁",
+      "titleEn": "Escape route",
+      "objectiveEn": "Clear the remaining threat at the freight-road fork",
+      "group": "spring.road.retreat",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q01.handoff",
+      "quest": "CH01-Q01",
+      "kind": "talk",
+      "hook": "CH01-Q01/Exit",
+      "title": "确认商队安全",
+      "objective": "到旧运货道出口和接应斥候会合",
+      "titleEn": "Caravan accounted for",
+      "objectiveEn": "Meet the scout at the old freight-road exit",
+      "speakerZh": "接应斥候",
+      "speakerEn": "Village scout",
+      "xp": 135,
+      "gold": 65,
+      "rewardItem": "item.consumable.field_tonic",
+      "rewardCount": 3,
+      "zh": [
+        "我在岔口接到了人。这条支路能安全回村，我来处理接下来的事。",
+        "商人托我带话。失踪的人已经找到了，洞里还得看看。顺着主路下到河谷，沿另一边的干地往西，别直接从坡上跳下去。"
+      ],
+      "en": [
+        "I met them at the fork. This branch is safe all the way back to the village. I'll take it from here.",
+        "The trader left a message. The caravan is accounted for, but the cave still needs a look. Follow the main road down to the river valley and take the dry ground west. Don't jump straight down the slope."
+      ]
+    },
+    {
+      "id": "ch01-q02.load_mark",
+      "quest": "CH01-Q02",
+      "kind": "inspect",
+      "hook": "CH01-Q01 -> CH01-Q02/Road_75",
+      "title": "旧运货记号",
+      "objective": "在下谷的转折处辨认回声方向",
+      "titleEn": "Freight-route mark",
+      "objectiveEn": "Read the mark where the road descends into the valley",
+      "zh": ["老路牌上刻着洞窟方向。商队在路牌下面又划了一道短线，和幸存者画的记号一样。回声沿西侧岩壁传来。"],
+      "en": ["The old freight sign points to the cavern. The caravan scratched a short line beneath it, just like the survivor's sketch. The echo carries along the western rock face."]
+    },
+    {
+      "id": "ch01-q02.approach",
+      "quest": "CH01-Q02",
+      "kind": "fight",
+      "hook": "CH01-Q01 -> CH01-Q02/Road_166",
+      "title": "洞口外的追兵",
+      "objective": "守住谷底回转处，清理堵路的追兵",
+      "titleEn": "Pursuers outside the cavern",
+      "objectiveEn": "Clear the pursuers blocking the bend",
+      "group": "spring.cave.approach",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q02.entry",
+      "quest": "CH01-Q02",
+      "kind": "inspect",
+      "hook": "CH01-Q02/Entry",
+      "title": "洞口的拖痕",
+      "objective": "调查洞口，再按 E 进入洞穴",
+      "titleEn": "Drag marks at the cave mouth",
+      "objectiveEn": "Examine the entrance, then press E to enter the cavern",
+      "zh": ["一条细长的拖痕沿入口平台延伸。风往里吹，洞里的回声却从深处接连传来，间隔并不相同。"],
+      "en": ["A narrow drag mark runs along the entrance platform. The wind blows inward, but the echoes from below arrive at irregular intervals."]
+    },
+    {
+      "id": "ch01-q02.shallow",
+      "quest": "CH01-Q02",
+      "kind": "fight",
+      "hook": "CH01-Q02/Path_12",
+      "title": "浅层通道",
+      "objective": "清除浅层通道中的小股敌人",
+      "titleEn": "Shallow passage",
+      "objectiveEn": "Clear the creatures that have occupied the upper passage",
+      "group": "spring.cave.shallows",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q02.camp_sign",
+      "quest": "CH01-Q02",
+      "kind": "inspect",
+      "hook": "CH01-Q02/Story",
+      "title": "熄灭的指路灯",
+      "objective": "辨认营地灯架下面的商队标志",
+      "titleEn": "Extinguished trail lamp",
+      "objectiveEn": "Identify the caravan mark under the lamp bracket",
+      "zh": ["铁架的挂钩朝里，商队的布条系在灯柄上。灯油还有，点亮它就能看清通往地下营地的坡道。"],
+      "en": ["The bracket is turned inward, with a caravan ribbon tied to the handle. There's still oil in the lamp. Lighting it reveals the slope down to the camp."]
+    },
+    {
+      "id": "ch01-q02.camp",
+      "quest": "CH01-Q02",
+      "kind": "fight",
+      "hook": "CH01-Q02/CombatPocket",
+      "title": "地下营地",
+      "objective": "清理坡底营地，留出后撤通路",
+      "titleEn": "Underground camp",
+      "objectiveEn": "Clear the camp below the slope and keep the retreat open",
+      "group": "spring.cave.camp",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q02.branch",
+      "quest": "CH01-Q02",
+      "kind": "inspect",
+      "hook": "CH01-Q02/Path_28",
+      "title": "回声分岔",
+      "objective": "辨认货箱拖痕，选择通向内室的低路",
+      "titleEn": "The echo fork",
+      "objectiveEn": "Read the crate marks and take the low route to the chamber",
+      "zh": ["宽口的地面没有新拖痕。另一条低路上有连续的木屑，岩壁每次回声都从它的方向传来。沿这条路能绕过上层落石。"],
+      "en": ["The wider opening has no fresh drag marks. A line of wood shavings leads down the low passage, where the echo originates. That route avoids the rubble above."]
+    },
+    {
+      "id": "ch01-q02.heavy",
+      "quest": "CH01-Q02",
+      "kind": "fight",
+      "hook": "CH01-Q02/Investigation",
+      "explicitPoint": true,
+      "x": -148.49,
+      "y": 0.632,
+      "z": -261.38,
+      "title": "双头食人魔",
+      "objective": "绕开重击落点，击败守住内室的双头食人魔",
+      "titleEn": "Two-Headed Ogre",
+      "objectiveEn": "Dodge the heavy strikes and defeat the Two-Headed Ogre",
+      "group": "spring.cave.heavy",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q02.fragment",
+      "quest": "CH01-Q02",
+      "kind": "inspect",
+      "hook": "CH01-Q02/Investigation",
+      "title": "刻纹残片",
+      "objective": "取回遗落货物，收起带刻纹的石质残片",
+      "titleEn": "Carved fragment",
+      "objectiveEn": "Recover the abandoned cargo and collect the carved stone",
+      "zh": [
+        "货箱底卡着一块石质残片。石面有三道平行刻线，末端转向同一个方向。箱子和它没有破损，可以一并带出去。",
+        "这里的震响已经停了。先沿点亮的灯架和原来门口出去，再把残片交给熟悉遗迹的人。"
+      ],
+      "en": [
+        "A stone fragment is wedged beneath a crate. Three parallel grooves turn the same way at the end. The crate and the stone are intact and can both be retrieved.",
+        "The tremors have stopped. Follow the lit bracket back to the entrance, then take the fragment to someone who knows the ruins."
+      ]
+    },
+    {
+      "id": "ch01-q02.return",
+      "quest": "CH01-Q02",
+      "kind": "inspect",
+      "hook": "CH01-Q02/OuterLanding",
+      "title": "验证地表出口",
+      "objective": "使用原入口回到地表，整理取回的货物",
+      "titleEn": "Return to the surface",
+      "objectiveEn": "Use the original entrance and check the recovered cargo outside",
+      "zh": ["货箱已经搬到能接货的地方。坡道灯标清楚，往返通路恢复。残片由你带走，和前面在巡路的遗迹调查员会合。"],
+      "en": ["The cargo has been left where it can be collected. The marked ramp is clear again. Take the fragment and meet the ruins surveyor along the road ahead."]
+    },
+    {
+      "id": "ch01-q02.identify",
+      "quest": "CH01-Q02",
+      "kind": "talk",
+      "hook": "CH01-Q02 -> CH01-Q03/Road_121",
+      "title": "辨认古老刻纹",
+      "objective": "向巡路调查员出示刻纹残片",
+      "titleEn": "Identify the old carving",
+      "objectiveEn": "Show the carved fragment to the surveyor",
+      "speakerZh": "遗迹调查员",
+      "speakerEn": "Ruins surveyor",
+      "xp": 270,
+      "gold": 105,
+      "rewardItem": "item.armor.raider_coat",
+      "rewardCount": 1,
+      "zh": [
+        "这种刻纹，我以前在附近的古老遗迹中见过。",
+        "那座遗迹已经荒废很久。如果洞穴里的异常与它有关，我们最好去确认一下。",
+        "顺坡上到东侧柱寺。那里有两段铭文，字形和你找到的残片可以对照。"
+      ],
+      "en": [
+        "I've seen markings like these in nearby ruins.",
+        "The ruins have been abandoned for years. If they're connected to what happened in the cave, we ought to check.",
+        "Head up to the pillared ruin to the east. There are two inscriptions there. You can compare their markings with the fragment."
+      ]
+    },
+    {
+      "id": "ch01-q03.outer",
+      "quest": "CH01-Q03",
+      "kind": "inspect",
+      "hook": "CH01-Q03/Entry",
+      "title": "遗迹外围",
+      "objective": "检查柱寺外围的损伤",
+      "titleEn": "Outside the ruins",
+      "objectiveEn": "Examine the damage around the pillared ruin",
+      "zh": ["倒下的石桩已长满青苔，裂口里面却没有积土。最近的震动撕开了原先合拢的缝。"],
+      "en": ["Moss covers the fallen post, but there's no dirt inside its split. A recent tremor reopened a seam that had once closed."]
+    },
+    {
+      "id": "ch01-q03.outer_guard",
+      "quest": "CH01-Q03",
+      "kind": "fight",
+      "hook": "CH01-Q03/Entry -> Focus/Road_4",
+      "title": "柱廊外围威胁",
+      "objective": "清理柱廊外的巡游敌人，保护调查通路",
+      "titleEn": "Threat outside the colonnade",
+      "objectiveEn": "Clear the roaming enemies and secure the survey route",
+      "group": "spring.ruins.outskirts",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q03.inscription_way",
+      "quest": "CH01-Q03",
+      "kind": "inspect",
+      "hook": "CH01-Q03/Scout",
+      "title": "铭文：引路",
+      "objective": "辨认外围铭文的路径记号",
+      "titleEn": "Inscription: direction",
+      "objectiveEn": "Identify the route marks on the outer inscription",
+      "zh": ["这一段刻着水道、遗迹和高地上的设施。刻线是设施之间的路线，顺序从谷地通往北方。"],
+      "en": ["This inscription shows waterways, ruin sites and installations on high ground. The grooves link them in a route running north from the valley."]
+    },
+    {
+      "id": "ch01-q03.inscription_seal",
+      "quest": "CH01-Q03",
+      "kind": "inspect",
+      "hook": "CH01-Q03/Focus",
+      "title": "铭文：封存",
+      "objective": "比对第二段铭文和洞内残片",
+      "titleEn": "Inscription: closure",
+      "objectiveEn": "Compare the second inscription with the cave fragment",
+      "zh": ["另一段描述封存。它的三道刻线和残片吻合，转向却相反。将两段对齐，缺口向着石台上的凹槽。"],
+      "en": ["The second inscription describes a closure. Its three grooves match the fragment but turn the opposite way. Align them and the gap points to a recess in the stone platform."]
+    },
+    {
+      "id": "ch01-q03.activate",
+      "quest": "CH01-Q03",
+      "kind": "inspect",
+      "hook": "CH01-Q03/Seal",
+      "title": "遗迹封印",
+      "objective": "将残片对准石台凹槽，检查封印反应",
+      "titleEn": "Ruins seal",
+      "objectiveEn": "Fit the fragment to the platform and observe the seal",
+      "zh": ["残片嵌入时，石台发出低鸣，地面微微震动。浅光沿立柱亮起，一道沉重的轮廓从石台旁站了起来。"],
+      "en": ["The fragment settles into the recess. The platform hums and the ground shakes. Faint light runs up the columns as a heavy silhouette rises beside the platform."]
+    },
+    {
+      "id": "ch01-q03.keeper",
+      "quest": "CH01-Q03",
+      "kind": "fight",
+      "hook": "CH01-Q03/forest.elite",
+      "title": "遗迹守印者",
+      "objective": "观察左肩弱点与重击前摇，击败守印者",
+      "titleEn": "Sealkeeper of the ruins",
+      "objectiveEn": "Watch the wind-up and target the left-shoulder weak point",
+      "group": "spring.ruins.keeper",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q03.record",
+      "quest": "CH01-Q03",
+      "kind": "inspect",
+      "hook": "CH01-Q03/NorthClue",
+      "title": "封存记录",
+      "objective": "调查战后打开的记录区域",
+      "titleEn": "Sealed records",
+      "objectiveEn": "Inspect the records exposed after the battle",
+      "zh": ["裂开的封石下露出一段旧路记。它只记载了几处设施配合发出信号，还标出一处通向北方道路的烽台。"],
+      "en": ["A road record lies beneath the split seal. It describes installations that signalled to one another and marks a beacon on the route north."]
+    },
+    {
+      "id": "ch01-q03.beacon_clue",
+      "quest": "CH01-Q03",
+      "kind": "talk",
+      "hook": "CH01-Q03/Exit",
+      "title": "烽台线索",
+      "objective": "将拓记交给等候的遗迹调查员",
+      "titleEn": "The beacon lead",
+      "objectiveEn": "Share the rubbing with the surveyor waiting by the ruins",
+      "speakerZh": "遗迹调查员",
+      "speakerEn": "Ruins surveyor",
+      "xp": 290,
+      "gold": 115,
+      "rewardItem": "item.consumable.field_tonic",
+      "rewardCount": 3,
+      "zh": [
+        "这份记录提到的烽台，最近也出现了异常。如果这些事情有关，那里或许还有其他线索。",
+        "外勤营地的人已经往哨站送了消息。沿干路去酒馆旁的营地报到，领队会告诉你哪条路能走。"
+      ],
+      "en": [
+        "The beacon in this record has been acting strangely. If these events are connected, there may be another clue there.",
+        "The field camp has already sent word to the watchpost. Follow the dry road to the camp beside the tavern. The captain will know which route is safe."
+      ]
+    },
+    {
+      "id": "ch01-q04.camp",
+      "quest": "CH01-Q04",
+      "kind": "talk",
+      "hook": "CH01-Q04/guide",
+      "title": "外勤营地报到",
+      "objective": "向营地领队说明遗迹的发现",
+      "titleEn": "Report to the field camp",
+      "objectiveEn": "Tell the field captain what you found at the ruins",
+      "speakerZh": "营地领队",
+      "speakerEn": "Field captain",
+      "zh": [
+        "那座烽台原本已经废弃，但最近开始发出奇怪的光。",
+        "如果你之前调查的遗迹与这里有关，里面可能还有我们不知道的东西。",
+        "穿过林路去哨站。守望人看得到烽台入口，先听听他的观察。"
+      ],
+      "en": [
+        "The beacon was abandoned, but lately it's been giving off a strange light.",
+        "If it connects to the ruins you investigated, there might still be something there that we don't know about.",
+        "Take the woodland road to the watchpost. The keeper can see the beacon entrance from there. Ask what he's observed."
+      ]
+    },
+    {
+      "id": "ch01-q04.path",
+      "quest": "CH01-Q04",
+      "kind": "inspect",
+      "hook": "CH01-Q04/Entry -> watch/Road_8",
+      "title": "哨站路标",
+      "objective": "确认岔路上的哨站方向",
+      "titleEn": "Watchpost waymark",
+      "objectiveEn": "Locate the watchpost route at the fork",
+      "zh": ["低处的旧道挨着湿地。新摆的石标指向山脊，从这边可以全程走干路。"],
+      "en": ["The old low road borders the marsh. A newly placed marker points up the ridge, where the ground stays dry all the way."]
+    },
+    {
+      "id": "ch01-q04.ridge",
+      "quest": "CH01-Q04",
+      "kind": "fight",
+      "hook": "CH01-Q04/Entry -> watch/Road_15",
+      "title": "林间混合伏击",
+      "objective": "利用林间视野，驱散封住山脊的伏击队",
+      "titleEn": "Woodland ambush",
+      "objectiveEn": "Use the tree line and clear the ambush on the ridge",
+      "group": "spring.beacon.ridge",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q04.watch",
+      "quest": "CH01-Q04",
+      "kind": "talk",
+      "hook": "CH01-Q04/warden",
+      "title": "哨站守望人",
+      "objective": "向守望人核对北方天气和烽台动静",
+      "titleEn": "Watchpost keeper",
+      "objectiveEn": "Ask the keeper about the northern weather and beacon",
+      "speakerZh": "守望人",
+      "speakerEn": "Watchpost keeper",
+      "zh": [
+        "昨夜还能听见山口的风一直在响。现在偶尔会停下来，烽台的光反倒更清楚了。",
+        "烽台入口有两种脚印。有人在坡上来回，其中有投火的家伙。先清理道路，再靠近门台。"
+      ],
+      "en": [
+        "Last night the wind never let up at the pass. Now it dies down from time to time, and the beacon's light is easier to see.",
+        "Two sets of tracks lead toward the entrance. Someone has been patrolling the slope, and one of them throws fire. Clear the road before you get to the gate."
+      ]
+    },
+    {
+      "id": "ch01-q04.outer",
+      "quest": "CH01-Q04",
+      "kind": "fight",
+      "hook": "CH01-Q04/forest.guard",
+      "title": "烽台外围战",
+      "objective": "击败古道刀手与投火者",
+      "titleEn": "Beacon perimeter",
+      "objectiveEn": "Defeat the road blades and the fire thrower",
+      "group": "spring.beacon.perimeter",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q04.warn",
+      "quest": "CH01-Q04",
+      "kind": "inspect",
+      "hook": "CH01-Q04/forest.guard -> gate/Road_16",
+      "title": "山坡异动",
+      "objective": "检查向入口延伸的间歇亮光",
+      "titleEn": "Unrest on the slope",
+      "objectiveEn": "Investigate the pulses of light leading to the entrance",
+      "zh": ["振动从石壁左侧传来，亮光沿石缝向烽台内侧移动。门前的石阶仍牢固，可以从那里观察院内。"],
+      "en": ["The tremor comes through the left rock face. Light runs along a crack toward the beacon. The gate steps are still sound and offer a view of the courtyard."]
+    },
+    {
+      "id": "ch01-q04.rearguard",
+      "quest": "CH01-Q04",
+      "kind": "fight",
+      "hook": "CH01-Q04/forest.guard -> gate/Road_22",
+      "title": "门前残部",
+      "objective": "击退试图控制烽台入口的残部",
+      "titleEn": "Gate rearguard",
+      "objectiveEn": "Drive back the force trying to hold the beacon entrance",
+      "group": "spring.beacon.gate",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q04.threshold",
+      "quest": "CH01-Q04",
+      "kind": "inspect",
+      "hook": "CH01-Q04/gate",
+      "title": "烽台入口",
+      "objective": "穿过正式入口，调查烽台庭院",
+      "titleEn": "Beacon entrance",
+      "objectiveEn": "Inspect the gate and approach the courtyard",
+      "zh": ["门槛上的纹路指向院内。岩间的风声忽然低下去，石阶下传来有节奏的碰撞。"],
+      "en": ["The grooves in the threshold point into the courtyard. The wind falls quiet between the rocks, and a rhythmic scrape comes from below the stairs."]
+    },
+    {
+      "id": "ch01-q04.sentinel",
+      "quest": "CH01-Q04",
+      "kind": "fight",
+      "hook": "CH01-Q04/forest.beacon",
+      "title": "烽台守卫",
+      "objective": "调查苏醒的烽台守卫并击败它",
+      "titleEn": "Beacon sentinel",
+      "objectiveEn": "Approach the awakening sentinel and defeat it",
+      "group": "spring.beacon.sentinel",
+      "zh": [],
+      "en": []
+    },
+    {
+      "id": "ch01-q04.aftermath",
+      "quest": "CH01-Q04",
+      "kind": "inspect",
+      "hook": "CH01-Q04/m10.beacon_residue",
+      "title": "北方道路的记录",
+      "objective": "调查战后烽台，收起指向雪山的记录",
+      "titleEn": "Record of the northern road",
+      "objectiveEn": "Examine the beacon and recover the directions to the snowy mountains",
+      "zh": [
+        "守卫倒下后，嵌在烽台上的石片滑出了卡槽。刻线越过山廊，通向北方雪山。旁边刻着通路巡检的记号。",
+        "先回村汇报，让熟悉山口的人核对这条路。"
+      ],
+      "en": [
+        "After the sentinel falls, a stone slip slides free of the beacon. Its lines cross the mountain corridor into the snowy peaks, beside a route inspection mark.",
+        "Return to the village first. Someone familiar with the pass can check the directions."
+      ]
+    },
+    {
+      "id": "ch01-q04.report",
+      "quest": "CH01-Q04",
+      "kind": "talk",
+      "hook": "Home/Merchant",
+      "title": "春境的异动",
+      "objective": "回村交付线索，结算春境第一章",
+      "titleEn": "Unrest in Springreach",
+      "objectiveEn": "Return to the village, report the findings and complete Chapter One",
+      "speakerZh": "春境村民",
+      "speakerEn": "Springreach villager",
+      "xp": 390,
+      "gold": 175,
+      "rewardItem": "item.consumable.field_tonic",
+      "rewardCount": 4,
+      "zh": [
+        "商队已经平安回来。你的记录和守望人送来的路报能对得上。",
+        "今天山口的风雪弱下来了，接应的人刚确认旧道安全，可以从山廊步行过去。",
+        "学院的春境外勤记录已经收齐。这一章可以结案了。等北方传来新的消息，我们再安排下一步。"
+      ],
+      "en": [
+        "The caravan is home safely. Your record matches the report the keeper sent from the road.",
+        "The storm at the pass has eased today. The scouts confirmed that the old road is safe. You can walk there through the mountain corridor.",
+        "We have everything for the academy's Springreach field report. This chapter is complete. We'll arrange the next assignment when news arrives from the north."
+      ]
+    }
+  ],
+  "encounters": [
+    {"id":"spring.road.ambush","hook":"CH01-Q01/Entry -> Focus/Road_26","wave":["goblin","goblin","goblin"]},
+    {"id":"spring.road.cart","hook":"CH01-Q01/Ambush","wave":["goblin","goblin_archer","goblin_archer","goblin"]},
+    {"id":"spring.road.retreat","hook":"CH01-Q01/Focus -> Exit/Road_11","wave":["goblin","goblin_archer"]},
+    {"id":"spring.cave.approach","hook":"CH01-Q01 -> CH01-Q02/Road_166","wave":["goblin_archer","orc","goblin"]},
+    {"id":"spring.cave.shallows","hook":"CH01-Q02/Path_12","wave":["goblin","goblin"]},
+    {"id":"spring.cave.camp","hook":"CH01-Q02/CombatPocket","wave":["goblin","goblin_archer","orc"]},
+    {"id":"spring.cave.heavy","hook":"CH01-Q02/Investigation","explicitPoint":true,"x":-148.49,"y":0.632,"z":-261.38,"wave":["cave_boss"]},
+    {"id":"spring.ruins.outskirts","hook":"CH01-Q03/Entry -> Focus/Road_4","wave":["goblin","goblin_archer","orc"]},
+    {"id":"spring.ruins.keeper","hook":"CH01-Q03/forest.elite","wave":["elite"]},
+    {"id":"spring.beacon.ridge","hook":"CH01-Q04/Entry -> watch/Road_15","wave":["goblin","goblin_archer","guard"]},
+    {"id":"spring.beacon.perimeter","hook":"CH01-Q04/forest.guard","wave":["guard","slinger","guard","slinger"]},
+    {"id":"spring.beacon.gate","hook":"CH01-Q04/forest.guard -> gate/Road_22","wave":["guard","slinger","orc"]},
+    {"id":"spring.beacon.sentinel","hook":"CH01-Q04/forest.beacon","wave":["boss"]}
+  ]
+}
