@@ -2,6 +2,8 @@
 
 [English case study](PORTFOLIO.md) · [项目主页](../README_CN.md)
 
+游戏实机演示 · [Bilibili](https://www.bilibili.com/video/BV1MUkQzSEsa/) · [YouTube](https://youtu.be/nPqSEPD28CI)
+
 **独立开发者兼技术负责人**
 
 我主导《菲利克斯：起源》从概念和初期原型走到完整可玩的春境首章，并交付可供审核的 Windows 候选。我制定需求、选择架构和技术、协调并行工作，并负责实机验收和版本发布决策。项目采用 AI 辅助开发，并使用合法授权的第三方资产。

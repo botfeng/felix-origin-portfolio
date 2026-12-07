@@ -4,7 +4,7 @@
 
 An independently developed, AI-assisted third-person 3D action RPG built with Unity. This offline Windows prototype follows an Academy trainee into the Spring region, combining investigation, exploration and real-time combat.
 
-[Engineering case study](docs/PORTFOLIO.md) · [System architecture](docs/ARCHITECTURE.md) · [Build guide](docs/BUILD_GUIDE.md) · [Gameplay gallery](media/screenshots/README.md)
+**[Watch on YouTube](https://youtu.be/nPqSEPD28CI)** · [Engineering case study](docs/PORTFOLIO.md) · [System architecture](docs/ARCHITECTURE.md) · [Build guide](docs/BUILD_GUIDE.md)
 
 ## Project Ownership & Engineering Contributions
 
@@ -14,7 +14,11 @@ An independently developed, AI-assisted third-person 3D action RPG built with Un
 - **Integrated the chapter and save lifecycle.** I coordinated scene, quest and asset work around stable IDs and scoped contracts. The Spring chapter has 40 configured stages and 13 encounters, with versioned world state and legacy save handling. [World system](docs/WORLD_SYSTEM.md) · [Save system](docs/SAVE_SYSTEM.md)
 - **Directed verification and delivery.** I set optimization constraints, reviewed Windows frame-time samples and playtest outcomes, and managed Git and candidate handoffs. The public source includes a separately runnable core test suite. [Verification](docs/VERIFICATION.md) · [Case studies](docs/PORTFOLIO.md)
 
-![A playable Spring village and its outskirts](media/screenshots/03-spring.jpg)
+## Gameplay Showcase
+
+[![Watch the FELIX: Origin gameplay showcase on YouTube. A mage faces the Beacon Sentinel.](media/screenshots/05-boss.jpg)](https://youtu.be/nPqSEPD28CI)
+
+**[Watch on YouTube](https://youtu.be/nPqSEPD28CI)** · [Watch on Bilibili](https://www.bilibili.com/video/BV1MUkQzSEsa/)
 
 ## What you can play
 
@@ -30,12 +34,12 @@ This portfolio covers a Windows prototype with the complete playable Spring chap
 | Character creation | Archer facing a cave enemy |
 | :---: | :---: |
 | ![Live character creation preview](media/screenshots/01-creation.jpg) | ![Archer aiming at an enemy in a live encounter](media/screenshots/04-combat.jpg) |
-| **Beacon Sentinel boss encounter** | **Spring surface map** |
-| ![Mage facing the Beacon Sentinel in Spring](media/screenshots/05-boss.jpg) | ![Spring surface map with waypoints](media/screenshots/07-map.jpg) |
+| **Spring village** | **Spring surface map** |
+| ![A playable Spring village and its outskirts](media/screenshots/03-spring.jpg) | ![Spring surface map with waypoints](media/screenshots/07-map.jpg) |
 | **Character and growth** | **Field inventory** |
 | ![Live character and growth screen](media/screenshots/06-growth.jpg) | ![Inventory with bag and equipment tabs](media/screenshots/08-inventory.jpg) |
 
-[See all seven frames and their source notes](media/screenshots/README.md). The standalone Windows game was captured with its interface set to English. **FELIX: Origin — Gameplay and Engineering Showcase** is planned for Bilibili and YouTube with English subtitles. Links will be added when the videos are live.
+The screenshots are from the standalone Windows game with its interface set to English. [See all seven frames and their source notes](media/screenshots/README.md)
 
 ## Engineering
 

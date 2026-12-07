@@ -14,6 +14,6 @@ These seven frames were captured in the same standalone Windows x64 candidate at
 | [Map and tracking](07-map.jpg) | Surface map with waypoints and tracking controls |
 | [Inventory](08-inventory.jpg) | Field pack and equipment access |
 
-## Planned video
+## Gameplay Showcase
 
-**FELIX: Origin — Gameplay and Engineering Showcase** is planned for Bilibili and YouTube, with English subtitles. Links will appear here after the videos are live.
+[Watch on YouTube](https://youtu.be/nPqSEPD28CI) · [在 Bilibili 观看](https://www.bilibili.com/video/BV1MUkQzSEsa/)

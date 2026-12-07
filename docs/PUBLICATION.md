@@ -8,7 +8,7 @@ Use the independent snapshot directory as the new repository root. The original 
 2. After approval, initialize a fresh repository on the main branch in the snapshot directory. Stage the review set, check that the generated test outputs are ignored, and make the first commit **Initial portfolio snapshot of FELIX: Origin**.
 3. After separate authorization, create **felix-origin-portfolio** on GitHub and push its new main branch. The default rendered homepage is the English README.
 4. If approved, use the optional prerelease tag **v0.1.0-portfolio.1**. A Windows binary upload requires its own distribution review.
-5. Replace the planned-video notice after the Bilibili and YouTube URLs are real and the uploaded media and subtitle tracks have been reviewed.
+5. When the gameplay video links change, update both homepages, both case studies and the [gameplay gallery](../media/screenshots/README.md).
 
 After approval, run these commands in the snapshot root and review the staged paths before committing:
 

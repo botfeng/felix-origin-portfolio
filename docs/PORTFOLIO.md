@@ -2,6 +2,8 @@
 
 [中文技术总结](PORTFOLIO_CN.md) · [Project home](../README.md)
 
+Gameplay showcase · [YouTube](https://youtu.be/nPqSEPD28CI) · [Bilibili](https://www.bilibili.com/video/BV1MUkQzSEsa/)
+
 **Independent Developer & Technical Lead**
 
 I led FELIX: Origin from concept and early prototype through a complete playable Spring chapter and reviewable Windows candidates. I defined requirements, selected the architecture and technologies, coordinated parallel workstreams, and owned playtest acceptance and release decisions. The game was built with AI-assisted development and incorporates licensed third-party assets.

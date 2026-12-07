@@ -4,7 +4,7 @@
 
 《菲利克斯：起源》是由一名独立开发者使用 Unity 制作的 AI 辅助第三人称 3D 动作 RPG。这个可玩的 Windows 离线原型讲述学院学员前往春境实践的冒险，包含剧情调查、开放探索和即时战斗。
 
-[作品集技术总结](docs/PORTFOLIO_CN.md) · [系统架构](docs/ARCHITECTURE.md) · [构建指南](docs/BUILD_GUIDE.md) · [实机图库](media/screenshots/README.md)
+**[在 Bilibili 看实机](https://www.bilibili.com/video/BV1MUkQzSEsa/)** · [作品集技术总结](docs/PORTFOLIO_CN.md) · [系统架构](docs/ARCHITECTURE.md) · [构建指南](docs/BUILD_GUIDE.md)
 
 ## 项目主导与工程贡献
 
@@ -14,7 +14,11 @@
 - **整合地图、任务与存档。** 我用稳定 ID 和接口契约协调场景、任务与美术资产工作。春境首章有 40 个已配置阶段、13 组遭遇，支持世界状态保存和旧档读取。 [世界系统](docs/WORLD_SYSTEM.md) · [存档系统](docs/SAVE_SYSTEM.md)
 - **主导验证与交付。** 我制定性能优化约束，审核 Windows 帧时间样本和实机验收结果，并管理 Git 和候选版交付。公开源码提供可独立运行的核心测试。 [验证记录](docs/VERIFICATION.md) · [技术案例](docs/PORTFOLIO_CN.md)
 
-![可进入的春境村庄和周边道路](media/screenshots/03-spring.jpg)
+## 游戏实机演示
+
+[![在 Bilibili 观看《FELIX: Origin》实机演示。画面中魔法师正面对战烽台守卫。](media/screenshots/05-boss.jpg)](https://www.bilibili.com/video/BV1MUkQzSEsa/)
+
+**[在 Bilibili 观看](https://www.bilibili.com/video/BV1MUkQzSEsa/)** · [在 YouTube 观看](https://youtu.be/nPqSEPD28CI)
 
 ## 可玩内容
 
@@ -30,12 +34,12 @@
 | 角色创建 | 弓箭手正对洞穴敌人 |
 | :---: | :---: |
 | ![角色创建的实时人物预览](media/screenshots/01-creation.jpg) | ![实战中弓箭手正面对准敌人](media/screenshots/04-combat.jpg) |
-| **烽台守卫 Boss 战** | **春境地表地图** |
-| ![春境实战中魔法师面对烽台守卫](media/screenshots/05-boss.jpg) | ![有锚点和任务标记的春境地表地图](media/screenshots/07-map.jpg) |
+| **春境村庄** | **春境地表地图** |
+| ![可进入的春境村庄和周边道路](media/screenshots/03-spring.jpg) | ![有锚点和任务标记的春境地表地图](media/screenshots/07-map.jpg) |
 | **角色与成长** | **冒险背包** |
 | ![实时人物和成长页面](media/screenshots/06-growth.jpg) | ![背包及装备入口](media/screenshots/08-inventory.jpg) |
 
-[查看全部七张实机画面和出处](media/screenshots/README.md)。画面统一取自英文界面的 Windows 独立候选。Bilibili 和 YouTube 演示拟使用英文标题 **FELIX: Origin — Gameplay and Engineering Showcase**，计划提供英文字幕，待视频上线后补实际链接。
+截图均取自英文界面的 Windows 独立候选。 [查看全部七张实机画面和出处](media/screenshots/README.md)
 
 ## 工程实现
 
